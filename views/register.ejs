@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.css" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="bg-gray-900 flex justify-center items-center h-screen">
+  <form class="bg-gray-800 p-6 rounded-lg shadow-lg w-full max-w-sm space-y-4" 
+      action="/user/register" method="POST"> 
+  <h2 class="text-white text-xl font-semibold text-center mb-4">Sign Up</h2>
+
+  <div>
+    <label for="username" class="block mb-2 text-sm font-medium text-gray-300">Username</label>
+    <input type="text" id="username" name="username" class="bg-gray-700 border border-gray-600 text-white text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5" placeholder="seika" required />
+  </div>
+
+  <div>
+    <label for="gmail" class="block mb-2 text-sm font-medium text-gray-300">Gmail</label>
+    <input type="email" id="gmail" name="gmail" class="bg-gray-700 border border-gray-600 text-white text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5" placeholder="example@gmail.com" required />
+  </div>
+
+  <div>
+    <label for="password" class="block mb-2 text-sm font-medium text-gray-300">Password</label>
+    <input type="password" id="password" name="password" class="bg-gray-700 border border-gray-600 text-white text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5" placeholder="••••••••" required />
+  </div>
+
+  <button type="submit" class="w-full text-white bg-blue-600 hover:bg-blue-700 font-medium rounded-lg text-sm px-5 py-2.5 text-center">Create Account</button>
+</form>
+
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"></script>
+  </body>
+</html>
+
